@@ -1,0 +1,35 @@
+{
+  "semilla": 20261225,
+  "mejor": {
+    "media_rapida": 58,
+    "media_lenta": 233,
+    "modo": "contraria",
+    "rentabilidad_backtest_pct": 196.7,
+    "rentabilidad_anual_backtest_pct": 16.8,
+    "sharpe_backtest": 0.98,
+    "caida_maxima_backtest_pct": 25.1,
+    "rentabilidad_fuera_pct": -0.1,
+    "sharpe_fuera": 0.0,
+    "caida_maxima_fuera_pct": 22.5
+  },
+  "poblacion": {
+    "pct_ganadoras_backtest": 50.7,
+    "sharpe_backtest_mediana": 0.01,
+    "n_con_sharpe_backtest_mayor_0_5": 108
+  },
+  "diez_mejores": {
+    "ganadoras_fuera": 5,
+    "sharpe_backtest_medio": 0.88,
+    "sharpe_fuera_medio": 0.05
+  },
+  "repeticion": {
+    "n_mercados": 200,
+    "sharpe_backtest_medio": 0.85,
+    "sharpe_fuera_medio": -0.04,
+    "rentabilidad_backtest_media_pct": 162.3,
+    "rentabilidad_fuera_media_pct": 2.0,
+    "rentabilidad_fuera_mediana_pct": -2.1,
+    "pct_mejor_gana_fuera": 48.0,
+    "pct_mejor_con_sharpe_backtest_mayor_0_5": 98.5
+  }
+}

@@ -21,6 +21,10 @@ python 01-sobreoptimizacion/experimento.py
 
 Cada experimento escribe sus cifras en un archivo `resultados.json` dentro de su carpeta. Cambia la semilla y compruébalo por tu cuenta.
 
+## Licencia
+
+El código se publica bajo la [licencia MIT](LICENSE): puedes usarlo, modificarlo y compartirlo libremente, citando su origen.
+
 ## Aviso
 
 Contenido exclusivamente educativo. No es asesoramiento financiero ni una recomendación de inversión. Operar en los mercados conlleva riesgo de pérdida.

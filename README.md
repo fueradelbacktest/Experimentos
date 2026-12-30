@@ -9,6 +9,7 @@ Aquí no hay señales ni estrategias para operar. Hay pruebas reproducibles sobr
 | N.º | Tema | Carpeta |
 | --- | --- | --- |
 | 1 | Sobreoptimización: la mejor de 1.000 estrategias al azar | [01-sobreoptimizacion](01-sobreoptimizacion) |
+| 2 | Seis ideas antes de programar un bot | [02-seis-ideas](02-seis-ideas) |
 
 ## Cómo ejecutarlos
 

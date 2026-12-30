@@ -1,0 +1,194 @@
+{
+  "1_stop": {
+    "ganadas_seguidas": 73,
+    "ultima_operacion_abierta_en": "2011-06-07 12:00:00",
+    "peor_flotante_en_ganancias": -142.8,
+    "peor_flotante_mediana_500_series": -147.1,
+    "series_atrapadas_mas_de_1_ano_al_final_pct": 99.4,
+    "take_profit_en_ATR_con_stop_de_1_ATR": {
+      "0.25": {
+        "acierto_pct": 80.2,
+        "media_por_operacion_R": 0.0022
+      },
+      "0.5": {
+        "acierto_pct": 66.8,
+        "media_por_operacion_R": 0.0017
+      },
+      "1": {
+        "acierto_pct": 50.1,
+        "media_por_operacion_R": 0.001
+      },
+      "1.5": {
+        "acierto_pct": 40.0,
+        "media_por_operacion_R": -0.0022
+      },
+      "2": {
+        "acierto_pct": 33.5,
+        "media_por_operacion_R": 0.0015
+      },
+      "3": {
+        "acierto_pct": 25.0,
+        "media_por_operacion_R": -0.0066
+      }
+    }
+  },
+  "2_atr": {
+    "atr_medio_en_dolares": {
+      "2003": 6.0,
+      "2004": 6.4,
+      "2005": 5.8,
+      "2006": 13.5,
+      "2007": 11.2,
+      "2008": 24.4,
+      "2009": 18.7,
+      "2010": 18.5,
+      "2011": 28.9,
+      "2012": 22.8,
+      "2013": 25.3,
+      "2014": 16.7,
+      "2015": 16.1,
+      "2016": 18.4,
+      "2017": 12.8,
+      "2018": 12.3,
+      "2019": 15.6,
+      "2020": 30.5,
+      "2021": 24.1,
+      "2022": 25.6,
+      "2023": 23.9,
+      "2024": 32.9,
+      "2025": 53.3
+    },
+    "salta_stop_10_dolares_pct": {
+      "2004": 2,
+      "2005": 2,
+      "2006": 23,
+      "2007": 17,
+      "2008": 45,
+      "2009": 36,
+      "2010": 35,
+      "2011": 50,
+      "2012": 46,
+      "2013": 47,
+      "2014": 31,
+      "2015": 31,
+      "2016": 35,
+      "2017": 20,
+      "2018": 19,
+      "2019": 26,
+      "2020": 56,
+      "2021": 50,
+      "2022": 51,
+      "2023": 46,
+      "2024": 60,
+      "2025": 76
+    },
+    "salta_stop_1_ATR_pct": {
+      "2004": 11,
+      "2005": 11,
+      "2006": 13,
+      "2007": 13,
+      "2008": 14,
+      "2009": 12,
+      "2010": 11,
+      "2011": 14,
+      "2012": 11,
+      "2013": 14,
+      "2014": 14,
+      "2015": 12,
+      "2016": 13,
+      "2017": 12,
+      "2018": 10,
+      "2019": 13,
+      "2020": 14,
+      "2021": 11,
+      "2022": 14,
+      "2023": 12,
+      "2024": 12,
+      "2025": 12
+    }
+  },
+  "3_complejidad": {
+    "0 filtros": {
+      "operaciones": 1429.0,
+      "pf_backtest": 1.0,
+      "pf_fuera_de_muestra": 1.0
+    },
+    "1 filtros": {
+      "operaciones": 268.5,
+      "pf_backtest": 1.24,
+      "pf_fuera_de_muestra": 1.09
+    },
+    "2 filtros": {
+      "operaciones": 117.0,
+      "pf_backtest": 1.53,
+      "pf_fuera_de_muestra": 1.1
+    },
+    "3 filtros": {
+      "operaciones": 75.0,
+      "pf_backtest": 1.81,
+      "pf_fuera_de_muestra": 1.13
+    },
+    "4 filtros": {
+      "operaciones": 63.5,
+      "pf_backtest": 2.07,
+      "pf_fuera_de_muestra": 1.14
+    },
+    "5 filtros": {
+      "operaciones": 63.0,
+      "pf_backtest": 2.18,
+      "pf_fuera_de_muestra": 1.07
+    },
+    "6 filtros": {
+      "operaciones": 62.0,
+      "pf_backtest": 2.25,
+      "pf_fuera_de_muestra": 1.1
+    }
+  },
+  "4_muestra": {
+    "pct_de_bots_sin_ventaja_con_PF_1.3_o_mas": {
+      "20": 25.64,
+      "30": 27.99,
+      "50": 16.52,
+      "100": 10.09,
+      "200": 3.04,
+      "300": 1.27,
+      "500": 0.19,
+      "1000": 0.0,
+      "2000": 0.0
+    }
+  },
+  "5_correlacion": {
+    "elegida": [
+      "US100_rebote",
+      "GBPUSD_rebote",
+      "USDJPY_tend"
+    ],
+    "parecidos": {
+      "correlacion_normal": 0.37,
+      "correlacion_10pct_mas_volatil": 0.58,
+      "otro_en_su_peor_10pct": 37,
+      "peor_semana": -5.8,
+      "caida_maxima": 8.2
+    },
+    "descorr": {
+      "correlacion_normal": -0.04,
+      "correlacion_10pct_mas_volatil": 0.32,
+      "otro_en_su_peor_10pct": 11,
+      "peor_semana": -3.1,
+      "caida_maxima": 7.4
+    },
+    "ultima_semana_feb_2020": {
+      "US100_rebote": -5.9,
+      "US30_rebote": -5.4,
+      "GER40_rebote": -6.1
+    }
+  },
+  "6_datos": {
+    "velas": 108859,
+    "velas_falsas": 40,
+    "pf_limpio": 0.96,
+    "pf_con_velas_falsas_mediana": 1.59,
+    "repeticiones_con_pf_mayor_que_1": 200,
+    "repeticiones": 200
+  }
+}
